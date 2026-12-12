@@ -36,16 +36,15 @@
                 {
                     "type": "git",
                     "url": "https://github.com/Berny23/virtual-surround-manager.git",
-                    "tag": "v1.3.1",
-                    "commit": "97db450e7bb3fe5c2620488197876c1061f8a981"
+                    "tag": "v1.4.0",
+                    "commit": "ff46b4b877a0fdb3ab01073bd3d90390d7e8f02f"
                 }
             ],
             "modules": [
                 {
                     "name": "pipewire",
                     "buildsystem": "meson",
-                    "//": "Available options: https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/meson_options.txt",
-                    "//": "sndfile is required for reading WAV files when creating the filter chain!",
+                    "//": "Available options: https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/meson_options.txt. sndfile is required for reading WAV files when creating the filter chain!",
                     "config-opts": [
                         "-Dsndfile=enabled",
                         "-Daudiomixer=enabled",
@@ -105,8 +104,8 @@
                         {
                             "type": "git",
                             "url": "https://gitlab.freedesktop.org/pipewire/pipewire.git",
-                            "tag": "1.6.8",
-                            "commit": "b741e0c74f5436f0c925f7741140db0efd32cf4e"
+                            "tag": "1.6.12",
+                            "commit": "d3069f761fe7d6e54980d55d59de22ce8cdf6bb4"
                         }
                     ]
                 },
@@ -128,8 +127,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/flatpak/libportal.git",
-                            "tag": "0.10.0",
-                            "commit": "c23024018c8eb076549a1517fcb2d7f80d3e2ed5"
+                            "tag": "0.11.0",
+                            "commit": "fc4d62cfe131e8494c82f597f92b2234d584c367"
                         }
                     ]
                 }
